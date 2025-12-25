@@ -1,0 +1,551 @@
+Graph,N,Algorithm,Time_Limit,Actual_Time,Best_Weight,Sol_Size,Operations
+"graph_n10_p12,5.gml",10,Exhaustive (P1),N/A,0.00185,76,N/A,1024
+"graph_n10_p12,5.gml",10,Greedy (P1),1 Iter,0.00008,76,N/A,6
+"graph_n10_p12,5.gml",10,Pure Random (P2),2.0,2.00001,76,6,261254
+"graph_n10_p12,5.gml",10,Rand Greedy (P2),2.0,2.00002,76,6,73553
+"graph_n10_p12,5.gml",10,Sim Annealing (P2),2.0,2.00001,76,6,488599
+"graph_n10_p25,0.gml",10,Exhaustive (P1),N/A,0.00212,50,N/A,1024
+"graph_n10_p25,0.gml",10,Greedy (P1),1 Iter,0.00006,50,N/A,4
+"graph_n10_p25,0.gml",10,Pure Random (P2),2.0,2.00002,50,4,264981
+"graph_n10_p25,0.gml",10,Rand Greedy (P2),2.0,2.00002,50,4,79230
+"graph_n10_p25,0.gml",10,Sim Annealing (P2),2.0,2.00001,50,4,574828
+"graph_n10_p50,0.gml",10,Exhaustive (P1),N/A,0.00340,28,N/A,1024
+"graph_n10_p50,0.gml",10,Greedy (P1),1 Iter,0.00008,34,N/A,3
+"graph_n10_p50,0.gml",10,Pure Random (P2),2.0,2.00001,28,2,392075
+"graph_n10_p50,0.gml",10,Rand Greedy (P2),2.0,2.00001,28,2,137314
+"graph_n10_p50,0.gml",10,Sim Annealing (P2),2.0,2.00001,28,2,698594
+"graph_n10_p75,0.gml",10,Exhaustive (P1),N/A,0.00196,18,N/A,1024
+"graph_n10_p75,0.gml",10,Greedy (P1),1 Iter,0.00004,18,N/A,2
+"graph_n10_p75,0.gml",10,Pure Random (P2),2.0,2.00001,18,2,420025
+"graph_n10_p75,0.gml",10,Rand Greedy (P2),2.0,2.00001,18,2,161574
+"graph_n10_p75,0.gml",10,Sim Annealing (P2),2.0,2.00001,18,2,714405
+"graph_n11_p12,5.gml",11,Exhaustive (P1),N/A,0.00312,90,N/A,2048
+"graph_n11_p12,5.gml",11,Greedy (P1),1 Iter,0.00006,95,N/A,7
+"graph_n11_p12,5.gml",11,Pure Random (P2),2.0,2.00001,90,6,345480
+"graph_n11_p12,5.gml",11,Rand Greedy (P2),2.0,2.00002,90,6,87431
+"graph_n11_p12,5.gml",11,Sim Annealing (P2),2.0,2.00001,90,6,653343
+"graph_n11_p25,0.gml",11,Exhaustive (P1),N/A,0.00353,46,N/A,2048
+"graph_n11_p25,0.gml",11,Greedy (P1),1 Iter,0.00005,63,N/A,5
+"graph_n11_p25,0.gml",11,Pure Random (P2),2.0,2.00001,46,3,353628
+"graph_n11_p25,0.gml",11,Rand Greedy (P2),2.0,2.00002,46,3,107705
+"graph_n11_p25,0.gml",11,Sim Annealing (P2),2.0,2.00001,46,3,668614
+"graph_n11_p50,0.gml",11,Exhaustive (P1),N/A,0.00408,28,N/A,2048
+"graph_n11_p50,0.gml",11,Greedy (P1),1 Iter,0.00006,31,N/A,3
+"graph_n11_p50,0.gml",11,Pure Random (P2),2.0,2.00001,28,2,377138
+"graph_n11_p50,0.gml",11,Rand Greedy (P2),2.0,2.00002,28,2,126261
+"graph_n11_p50,0.gml",11,Sim Annealing (P2),2.0,2.00001,28,2,682134
+"graph_n11_p75,0.gml",11,Exhaustive (P1),N/A,0.00484,20,N/A,2048
+"graph_n11_p75,0.gml",11,Greedy (P1),1 Iter,0.00004,24,N/A,2
+"graph_n11_p75,0.gml",11,Pure Random (P2),2.0,2.00001,20,2,391823
+"graph_n11_p75,0.gml",11,Rand Greedy (P2),2.0,2.00001,20,2,141697
+"graph_n11_p75,0.gml",11,Sim Annealing (P2),2.0,2.00001,20,2,704090
+"graph_n12_p12,5.gml",12,Exhaustive (P1),N/A,0.00544,85,N/A,4096
+"graph_n12_p12,5.gml",12,Greedy (P1),1 Iter,0.00006,85,N/A,6
+"graph_n12_p12,5.gml",12,Pure Random (P2),2.0,2.00001,85,6,328014
+"graph_n12_p12,5.gml",12,Rand Greedy (P2),2.0,2.00002,85,6,85408
+"graph_n12_p12,5.gml",12,Sim Annealing (P2),2.0,2.00001,85,6,640745
+"graph_n12_p25,0.gml",12,Exhaustive (P1),N/A,0.00735,50,N/A,4096
+"graph_n12_p25,0.gml",12,Greedy (P1),1 Iter,0.00005,50,N/A,4
+"graph_n12_p25,0.gml",12,Pure Random (P2),2.0,2.00001,50,4,335183
+"graph_n12_p25,0.gml",12,Rand Greedy (P2),2.0,2.00002,50,4,88920
+"graph_n12_p25,0.gml",12,Sim Annealing (P2),2.0,2.00001,50,4,650758
+"graph_n12_p50,0.gml",12,Exhaustive (P1),N/A,0.00846,25,N/A,4096
+"graph_n12_p50,0.gml",12,Greedy (P1),1 Iter,0.00005,30,N/A,3
+"graph_n12_p50,0.gml",12,Pure Random (P2),2.0,2.00001,25,2,349655
+"graph_n12_p50,0.gml",12,Rand Greedy (P2),2.0,2.00003,25,2,105212
+"graph_n12_p50,0.gml",12,Sim Annealing (P2),2.0,2.00001,25,2,679890
+"graph_n12_p75,0.gml",12,Exhaustive (P1),N/A,0.00939,14,N/A,4096
+"graph_n12_p75,0.gml",12,Greedy (P1),1 Iter,0.00004,20,N/A,2
+"graph_n12_p75,0.gml",12,Pure Random (P2),2.0,2.00001,14,1,378375
+"graph_n12_p75,0.gml",12,Rand Greedy (P2),2.0,2.00001,14,1,133522
+"graph_n12_p75,0.gml",12,Sim Annealing (P2),2.0,2.00001,14,1,678265
+"graph_n13_p12,5.gml",13,Exhaustive (P1),N/A,0.01151,98,N/A,8192
+"graph_n13_p12,5.gml",13,Greedy (P1),1 Iter,0.00007,98,N/A,7
+"graph_n13_p12,5.gml",13,Pure Random (P2),2.0,2.00001,98,7,311402
+"graph_n13_p12,5.gml",13,Rand Greedy (P2),2.0,2.00003,98,7,72591
+"graph_n13_p12,5.gml",13,Sim Annealing (P2),2.0,2.00001,98,7,625248
+"graph_n13_p25,0.gml",13,Exhaustive (P1),N/A,0.01408,56,N/A,8192
+"graph_n13_p25,0.gml",13,Greedy (P1),1 Iter,0.00006,66,N/A,5
+"graph_n13_p25,0.gml",13,Pure Random (P2),2.0,2.00001,56,4,310325
+"graph_n13_p25,0.gml",13,Rand Greedy (P2),2.0,2.00002,56,4,80423
+"graph_n13_p25,0.gml",13,Sim Annealing (P2),2.0,2.00001,56,4,633923
+"graph_n13_p50,0.gml",13,Exhaustive (P1),N/A,0.01837,25,N/A,8192
+"graph_n13_p50,0.gml",13,Greedy (P1),1 Iter,0.00005,32,N/A,3
+"graph_n13_p50,0.gml",13,Pure Random (P2),2.0,2.00001,25,2,334498
+"graph_n13_p50,0.gml",13,Rand Greedy (P2),2.0,2.00001,25,2,96873
+"graph_n13_p50,0.gml",13,Sim Annealing (P2),2.0,2.00001,25,2,667070
+"graph_n13_p75,0.gml",13,Exhaustive (P1),N/A,0.02091,20,N/A,8192
+"graph_n13_p75,0.gml",13,Greedy (P1),1 Iter,0.00004,20,N/A,2
+"graph_n13_p75,0.gml",13,Pure Random (P2),2.0,2.00001,20,2,366506
+"graph_n13_p75,0.gml",13,Rand Greedy (P2),2.0,2.00002,20,2,117407
+"graph_n13_p75,0.gml",13,Sim Annealing (P2),2.0,2.00001,20,2,692902
+"graph_n14_p12,5.gml",14,Exhaustive (P1),N/A,0.02427,111,N/A,16384
+"graph_n14_p12,5.gml",14,Greedy (P1),1 Iter,0.00008,112,N/A,8
+"graph_n14_p12,5.gml",14,Pure Random (P2),2.0,2.00001,111,8,295467
+"graph_n14_p12,5.gml",14,Rand Greedy (P2),2.0,2.00001,111,8,62648
+"graph_n14_p12,5.gml",14,Sim Annealing (P2),2.0,2.00001,111,8,592817
+"graph_n14_p25,0.gml",14,Exhaustive (P1),N/A,0.03028,63,N/A,16384
+"graph_n14_p25,0.gml",14,Greedy (P1),1 Iter,0.00008,78,N/A,6
+"graph_n14_p25,0.gml",14,Pure Random (P2),2.0,2.00001,63,5,298905
+"graph_n14_p25,0.gml",14,Rand Greedy (P2),2.0,2.00002,63,5,72115
+"graph_n14_p25,0.gml",14,Sim Annealing (P2),2.0,2.00001,63,5,620768
+"graph_n14_p50,0.gml",14,Exhaustive (P1),N/A,0.04038,34,N/A,16384
+"graph_n14_p50,0.gml",14,Greedy (P1),1 Iter,0.00006,34,N/A,3
+"graph_n14_p50,0.gml",14,Pure Random (P2),2.0,2.00001,34,3,328142
+"graph_n14_p50,0.gml",14,Rand Greedy (P2),2.0,2.00001,34,3,87653
+"graph_n14_p50,0.gml",14,Sim Annealing (P2),2.0,2.00001,34,3,651536
+"graph_n14_p75,0.gml",14,Exhaustive (P1),N/A,0.04377,20,N/A,16384
+"graph_n14_p75,0.gml",14,Greedy (P1),1 Iter,0.00005,23,N/A,2
+"graph_n14_p75,0.gml",14,Pure Random (P2),2.0,2.00001,20,1,348382
+"graph_n14_p75,0.gml",14,Rand Greedy (P2),2.0,2.00001,23,2,97065
+"graph_n14_p75,0.gml",14,Sim Annealing (P2),2.0,2.00001,20,1,690035
+"graph_n15_p12,5.gml",15,Exhaustive (P1),N/A,0.05193,90,N/A,32768
+"graph_n15_p12,5.gml",15,Greedy (P1),1 Iter,0.00008,90,N/A,6
+"graph_n15_p12,5.gml",15,Pure Random (P2),2.0,2.00001,90,6,285109
+"graph_n15_p12,5.gml",15,Rand Greedy (P2),2.0,2.00001,90,6,62453
+"graph_n15_p12,5.gml",15,Sim Annealing (P2),2.0,2.00001,90,6,614690
+"graph_n15_p25,0.gml",15,Exhaustive (P1),N/A,0.06263,67,N/A,32768
+"graph_n15_p25,0.gml",15,Greedy (P1),1 Iter,0.00007,67,N/A,5
+"graph_n15_p25,0.gml",15,Pure Random (P2),2.0,2.00001,67,5,281873
+"graph_n15_p25,0.gml",15,Rand Greedy (P2),2.0,2.00004,67,5,64298
+"graph_n15_p25,0.gml",15,Sim Annealing (P2),2.0,2.00001,67,5,606208
+"graph_n15_p50,0.gml",15,Exhaustive (P1),N/A,0.08543,31,N/A,32768
+"graph_n15_p50,0.gml",15,Greedy (P1),1 Iter,0.00006,36,N/A,3
+"graph_n15_p50,0.gml",15,Pure Random (P2),2.0,2.00001,31,2,311908
+"graph_n15_p50,0.gml",15,Rand Greedy (P2),2.0,2.00001,31,2,82844
+"graph_n15_p50,0.gml",15,Sim Annealing (P2),2.0,2.00001,31,2,654885
+"graph_n15_p75,0.gml",15,Exhaustive (P1),N/A,0.09277,18,N/A,32768
+"graph_n15_p75,0.gml",15,Greedy (P1),1 Iter,0.00006,18,N/A,2
+"graph_n15_p75,0.gml",15,Pure Random (P2),2.0,2.00001,18,2,341601
+"graph_n15_p75,0.gml",15,Rand Greedy (P2),2.0,2.00002,18,2,97556
+"graph_n15_p75,0.gml",15,Sim Annealing (P2),2.0,2.00001,18,2,676582
+"graph_n16_p12,5.gml",16,Exhaustive (P1),N/A,0.10958,101,N/A,65536
+"graph_n16_p12,5.gml",16,Greedy (P1),1 Iter,0.00010,112,N/A,9
+"graph_n16_p12,5.gml",16,Pure Random (P2),2.0,2.00001,101,7,272295
+"graph_n16_p12,5.gml",16,Rand Greedy (P2),2.0,2.00003,101,7,50556
+"graph_n16_p12,5.gml",16,Sim Annealing (P2),2.0,2.00001,101,7,590695
+"graph_n16_p25,0.gml",16,Exhaustive (P1),N/A,0.13882,56,N/A,65536
+"graph_n16_p25,0.gml",16,Greedy (P1),1 Iter,0.00009,66,N/A,6
+"graph_n16_p25,0.gml",16,Pure Random (P2),2.0,2.00001,56,4,276229
+"graph_n16_p25,0.gml",16,Rand Greedy (P2),2.0,2.00001,56,4,59013
+"graph_n16_p25,0.gml",16,Sim Annealing (P2),2.0,2.00001,56,4,612302
+"graph_n16_p50,0.gml",16,Exhaustive (P1),N/A,0.18341,26,N/A,65536
+"graph_n16_p50,0.gml",16,Greedy (P1),1 Iter,0.00006,26,N/A,3
+"graph_n16_p50,0.gml",16,Pure Random (P2),2.0,2.00001,26,3,301675
+"graph_n16_p50,0.gml",16,Rand Greedy (P2),2.0,2.00001,26,3,74068
+"graph_n16_p50,0.gml",16,Sim Annealing (P2),2.0,2.00001,26,3,639253
+"graph_n16_p75,0.gml",16,Exhaustive (P1),N/A,0.20248,10,N/A,65536
+"graph_n16_p75,0.gml",16,Greedy (P1),1 Iter,0.00006,10,N/A,2
+"graph_n16_p75,0.gml",16,Pure Random (P2),2.0,2.00001,10,2,331456
+"graph_n16_p75,0.gml",16,Rand Greedy (P2),2.0,2.00002,10,2,94038
+"graph_n16_p75,0.gml",16,Sim Annealing (P2),2.0,2.00001,10,2,668725
+"graph_n17_p12,5.gml",17,Exhaustive (P1),N/A,0.23195,98,N/A,131072
+"graph_n17_p12,5.gml",17,Greedy (P1),1 Iter,0.00011,114,N/A,9
+"graph_n17_p12,5.gml",17,Pure Random (P2),2.0,2.00001,98,8,260731
+"graph_n17_p12,5.gml",17,Rand Greedy (P2),2.0,2.00002,98,8,47720
+"graph_n17_p12,5.gml",17,Sim Annealing (P2),2.0,2.00001,98,8,573530
+"graph_n17_p25,0.gml",17,Exhaustive (P1),N/A,0.30573,49,N/A,131072
+"graph_n17_p25,0.gml",17,Greedy (P1),1 Iter,0.00010,51,N/A,5
+"graph_n17_p25,0.gml",17,Pure Random (P2),2.0,2.00001,49,5,255055
+"graph_n17_p25,0.gml",17,Rand Greedy (P2),2.0,2.00001,49,5,52870
+"graph_n17_p25,0.gml",17,Sim Annealing (P2),2.0,2.00001,49,5,598282
+"graph_n17_p50,0.gml",17,Exhaustive (P1),N/A,0.39664,24,N/A,131072
+"graph_n17_p50,0.gml",17,Greedy (P1),1 Iter,0.00009,26,N/A,4
+"graph_n17_p50,0.gml",17,Pure Random (P2),2.0,2.00001,24,3,292121
+"graph_n17_p50,0.gml",17,Rand Greedy (P2),2.0,2.00001,24,3,61863
+"graph_n17_p50,0.gml",17,Sim Annealing (P2),2.0,2.00001,24,3,633300
+"graph_n17_p75,0.gml",17,Exhaustive (P1),N/A,0.42727,5,N/A,131072
+"graph_n17_p75,0.gml",17,Greedy (P1),1 Iter,0.00006,5,N/A,2
+"graph_n17_p75,0.gml",17,Pure Random (P2),2.0,2.00001,5,2,314293
+"graph_n17_p75,0.gml",17,Rand Greedy (P2),2.0,2.00003,5,2,72643
+"graph_n17_p75,0.gml",17,Sim Annealing (P2),2.0,2.00001,5,2,665488
+"graph_n18_p12,5.gml",18,Exhaustive (P1),N/A,0.49166,77,N/A,262144
+"graph_n18_p12,5.gml",18,Greedy (P1),1 Iter,0.00012,81,N/A,9
+"graph_n18_p12,5.gml",18,Pure Random (P2),2.0,2.00001,77,7,251638
+"graph_n18_p12,5.gml",18,Rand Greedy (P2),2.0,2.00001,77,7,45382
+"graph_n18_p12,5.gml",18,Sim Annealing (P2),2.0,2.00001,77,7,571760
+"graph_n18_p25,0.gml",18,Exhaustive (P1),N/A,0.64835,39,N/A,262144
+"graph_n18_p25,0.gml",18,Greedy (P1),1 Iter,0.00009,40,N/A,5
+"graph_n18_p25,0.gml",18,Pure Random (P2),2.0,2.00001,39,5,255544
+"graph_n18_p25,0.gml",18,Rand Greedy (P2),2.0,2.00001,39,5,49814
+"graph_n18_p25,0.gml",18,Sim Annealing (P2),2.0,2.00001,39,5,578060
+"graph_n18_p50,0.gml",18,Exhaustive (P1),N/A,0.84940,13,N/A,262144
+"graph_n18_p50,0.gml",18,Greedy (P1),1 Iter,0.00008,13,N/A,3
+"graph_n18_p50,0.gml",18,Pure Random (P2),2.0,2.00001,13,3,273884
+"graph_n18_p50,0.gml",18,Rand Greedy (P2),2.0,2.00004,13,3,58457
+"graph_n18_p50,0.gml",18,Sim Annealing (P2),2.0,2.00001,13,3,625706
+"graph_n18_p75,0.gml",18,Exhaustive (P1),N/A,0.91364,6,N/A,262144
+"graph_n18_p75,0.gml",18,Greedy (P1),1 Iter,0.00008,8,N/A,3
+"graph_n18_p75,0.gml",18,Pure Random (P2),2.0,2.00001,6,2,303798
+"graph_n18_p75,0.gml",18,Rand Greedy (P2),2.0,2.00003,6,2,67509
+"graph_n18_p75,0.gml",18,Sim Annealing (P2),2.0,2.00001,6,2,652550
+"graph_n19_p12,5.gml",19,Exhaustive (P1),N/A,1.07768,108,N/A,524288
+"graph_n19_p12,5.gml",19,Greedy (P1),1 Iter,0.00016,108,N/A,10
+"graph_n19_p12,5.gml",19,Pure Random (P2),2.0,2.00001,108,10,231225
+"graph_n19_p12,5.gml",19,Rand Greedy (P2),2.0,2.00005,108,10,37066
+"graph_n19_p12,5.gml",19,Sim Annealing (P2),2.0,2.00001,108,10,548249
+"graph_n19_p25,0.gml",19,Exhaustive (P1),N/A,1.47831,43,N/A,524288
+"graph_n19_p25,0.gml",19,Greedy (P1),1 Iter,0.00014,53,N/A,7
+"graph_n19_p25,0.gml",19,Pure Random (P2),2.0,2.00001,43,5,245030
+"graph_n19_p25,0.gml",19,Rand Greedy (P2),2.0,2.00004,43,5,42628
+"graph_n19_p25,0.gml",19,Sim Annealing (P2),2.0,2.00001,43,5,585081
+"graph_n19_p50,0.gml",19,Exhaustive (P1),N/A,1.87312,13,N/A,524288
+"graph_n19_p50,0.gml",19,Greedy (P1),1 Iter,0.00012,15,N/A,4
+"graph_n19_p50,0.gml",19,Pure Random (P2),2.0,2.00001,13,3,264787
+"graph_n19_p50,0.gml",19,Rand Greedy (P2),2.0,2.00002,13,3,54285
+"graph_n19_p50,0.gml",19,Sim Annealing (P2),2.0,2.00001,13,3,609489
+"graph_n19_p75,0.gml",19,Exhaustive (P1),N/A,1.99458,5,N/A,524288
+"graph_n19_p75,0.gml",19,Greedy (P1),1 Iter,0.00007,5,N/A,2
+"graph_n19_p75,0.gml",19,Pure Random (P2),2.0,2.00001,5,2,286220
+"graph_n19_p75,0.gml",19,Rand Greedy (P2),2.0,2.00002,5,2,64448
+"graph_n19_p75,0.gml",19,Sim Annealing (P2),2.0,2.00001,5,2,640627
+"graph_n20_p12,5.gml",20,Exhaustive (P1),N/A,2.14124,87,N/A,1048576
+"graph_n20_p12,5.gml",20,Greedy (P1),1 Iter,0.00013,87,N/A,8
+"graph_n20_p12,5.gml",20,Pure Random (P2),2.0,2.00001,90,9,221981
+"graph_n20_p12,5.gml",20,Rand Greedy (P2),2.0,2.00002,87,8,37668
+"graph_n20_p12,5.gml",20,Sim Annealing (P2),2.0,2.00001,87,8,555791
+"graph_n20_p25,0.gml",20,Exhaustive (P1),N/A,2.94501,45,N/A,1048576
+"graph_n20_p25,0.gml",20,Greedy (P1),1 Iter,0.00014,49,N/A,6
+"graph_n20_p25,0.gml",20,Pure Random (P2),2.0,2.00001,45,5,228642
+"graph_n20_p25,0.gml",20,Rand Greedy (P2),2.0,2.00001,45,5,38785
+"graph_n20_p25,0.gml",20,Sim Annealing (P2),2.0,2.00001,45,5,571956
+"graph_n20_p50,0.gml",20,Exhaustive (P1),N/A,3.87635,20,N/A,1048576
+"graph_n20_p50,0.gml",20,Greedy (P1),1 Iter,0.00014,25,N/A,5
+"graph_n20_p50,0.gml",20,Pure Random (P2),2.0,2.00001,20,3,254141
+"graph_n20_p50,0.gml",20,Rand Greedy (P2),2.0,2.00003,20,3,46598
+"graph_n20_p50,0.gml",20,Sim Annealing (P2),2.0,2.00001,20,3,601919
+"graph_n20_p75,0.gml",20,Exhaustive (P1),N/A,4.21856,9,N/A,1048576
+"graph_n20_p75,0.gml",20,Greedy (P1),1 Iter,0.00009,12,N/A,3
+"graph_n20_p75,0.gml",20,Pure Random (P2),2.0,2.00001,9,2,279072
+"graph_n20_p75,0.gml",20,Rand Greedy (P2),2.0,2.00001,9,2,50561
+"graph_n20_p75,0.gml",20,Sim Annealing (P2),2.0,2.00001,9,2,639710
+"graph_n21_p12,5.gml",21,Exhaustive (P1),N/A,4.78489,66,N/A,2097152
+"graph_n21_p12,5.gml",21,Greedy (P1),1 Iter,0.00015,68,N/A,9
+"graph_n21_p12,5.gml",21,Pure Random (P2),2.0,2.00001,66,8,221628
+"graph_n21_p12,5.gml",21,Rand Greedy (P2),2.0,2.00006,66,8,33925
+"graph_n21_p12,5.gml",21,Sim Annealing (P2),2.0,2.00001,66,8,546440
+"graph_n21_p25,0.gml",21,Exhaustive (P1),N/A,6.71099,26,N/A,2097152
+"graph_n21_p25,0.gml",21,Greedy (P1),1 Iter,0.00016,34,N/A,6
+"graph_n21_p25,0.gml",21,Pure Random (P2),2.0,2.00001,26,4,229360
+"graph_n21_p25,0.gml",21,Rand Greedy (P2),2.0,2.00001,26,4,39374
+"graph_n21_p25,0.gml",21,Sim Annealing (P2),2.0,2.00001,26,4,567529
+"graph_n21_p50,0.gml",21,Exhaustive (P1),N/A,8.18609,11,N/A,2097152
+"graph_n21_p50,0.gml",21,Greedy (P1),1 Iter,0.00014,13,N/A,4
+"graph_n21_p50,0.gml",21,Pure Random (P2),2.0,2.00002,11,3,247687
+"graph_n21_p50,0.gml",21,Rand Greedy (P2),2.0,2.00004,11,3,44437
+"graph_n21_p50,0.gml",21,Sim Annealing (P2),2.0,2.00001,11,3,594247
+"graph_n21_p75,0.gml",21,Exhaustive (P1),N/A,8.93771,5,N/A,2097152
+"graph_n21_p75,0.gml",21,Greedy (P1),1 Iter,0.00008,5,N/A,2
+"graph_n21_p75,0.gml",21,Pure Random (P2),2.0,2.00001,5,2,252791
+"graph_n21_p75,0.gml",21,Rand Greedy (P2),2.0,2.00001,5,2,56803
+"graph_n21_p75,0.gml",21,Sim Annealing (P2),2.0,2.00001,5,2,638278
+"graph_n22_p12,5.gml",22,Exhaustive (P1),N/A,9.74688,88,N/A,4194304
+"graph_n22_p12,5.gml",22,Greedy (P1),1 Iter,0.00017,88,N/A,9
+"graph_n22_p12,5.gml",22,Pure Random (P2),2.0,2.00001,88,9,191395
+"graph_n22_p12,5.gml",22,Rand Greedy (P2),2.0,2.00003,88,9,33399
+"graph_n22_p12,5.gml",22,Sim Annealing (P2),2.0,2.00001,88,9,510468
+"graph_n22_p25,0.gml",22,Exhaustive (P1),N/A,13.76175,29,N/A,4194304
+"graph_n22_p25,0.gml",22,Greedy (P1),1 Iter,0.00017,29,N/A,6
+"graph_n22_p25,0.gml",22,Pure Random (P2),2.0,2.00001,29,6,206748
+"graph_n22_p25,0.gml",22,Rand Greedy (P2),2.0,2.00004,29,6,37294
+"graph_n22_p25,0.gml",22,Sim Annealing (P2),2.0,2.00001,29,6,563427
+"graph_n22_p50,0.gml",22,Exhaustive (P1),N/A,17.09379,8,N/A,4194304
+"graph_n22_p50,0.gml",22,Greedy (P1),1 Iter,0.00013,8,N/A,3
+"graph_n22_p50,0.gml",22,Pure Random (P2),2.0,2.00002,8,3,239467
+"graph_n22_p50,0.gml",22,Rand Greedy (P2),2.0,2.00003,8,3,43220
+"graph_n22_p50,0.gml",22,Sim Annealing (P2),2.0,2.00001,8,3,605999
+"graph_n22_p75,0.gml",22,Exhaustive (P1),N/A,18.56982,5,N/A,4194304
+"graph_n22_p75,0.gml",22,Greedy (P1),1 Iter,0.00009,5,N/A,2
+"graph_n22_p75,0.gml",22,Pure Random (P2),2.0,2.00001,5,2,259327
+"graph_n22_p75,0.gml",22,Rand Greedy (P2),2.0,2.00001,5,2,44027
+"graph_n22_p75,0.gml",22,Sim Annealing (P2),2.0,2.00001,5,2,627012
+"graph_n23_p12,5.gml",23,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n23_p12,5.gml",23,Greedy (P1),1 Iter,0.00050,62,N/A,8
+"graph_n23_p12,5.gml",23,Pure Random (P2),2.0,2.00002,62,8,201822
+"graph_n23_p12,5.gml",23,Rand Greedy (P2),2.0,2.00007,62,8,30704
+"graph_n23_p12,5.gml",23,Sim Annealing (P2),2.0,2.00001,62,8,533676
+"graph_n23_p25,0.gml",23,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n23_p25,0.gml",23,Greedy (P1),1 Iter,0.00019,36,N/A,6
+"graph_n23_p25,0.gml",23,Pure Random (P2),2.0,2.00001,31,5,205065
+"graph_n23_p25,0.gml",23,Rand Greedy (P2),2.0,2.00006,31,5,32904
+"graph_n23_p25,0.gml",23,Sim Annealing (P2),2.0,2.00001,31,5,549232
+"graph_n23_p50,0.gml",23,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n23_p50,0.gml",23,Greedy (P1),1 Iter,0.00020,13,N/A,4
+"graph_n23_p50,0.gml",23,Pure Random (P2),2.0,2.00001,13,4,235784
+"graph_n23_p50,0.gml",23,Rand Greedy (P2),2.0,2.00004,13,4,36746
+"graph_n23_p50,0.gml",23,Sim Annealing (P2),2.0,2.00001,13,4,587754
+"graph_n23_p75,0.gml",23,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n23_p75,0.gml",23,Greedy (P1),1 Iter,0.00013,8,N/A,3
+"graph_n23_p75,0.gml",23,Pure Random (P2),2.0,2.00001,8,2,258007
+"graph_n23_p75,0.gml",23,Rand Greedy (P2),2.0,2.00004,8,2,38473
+"graph_n23_p75,0.gml",23,Sim Annealing (P2),2.0,2.00001,8,2,632223
+"graph_n24_p12,5.gml",24,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n24_p12,5.gml",24,Greedy (P1),1 Iter,0.00042,102,N/A,11
+"graph_n24_p12,5.gml",24,Pure Random (P2),2.0,2.00001,95,8,198178
+"graph_n24_p12,5.gml",24,Rand Greedy (P2),2.0,2.00002,94,9,27519
+"graph_n24_p12,5.gml",24,Sim Annealing (P2),2.0,2.00001,94,9,531828
+"graph_n24_p25,0.gml",24,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n24_p25,0.gml",24,Greedy (P1),1 Iter,0.00021,40,N/A,6
+"graph_n24_p25,0.gml",24,Pure Random (P2),2.0,2.00001,36,5,204935
+"graph_n24_p25,0.gml",24,Rand Greedy (P2),2.0,2.00002,36,5,31339
+"graph_n24_p25,0.gml",24,Sim Annealing (P2),2.0,2.00001,36,5,547767
+"graph_n24_p50,0.gml",24,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n24_p50,0.gml",24,Greedy (P1),1 Iter,0.00018,13,N/A,4
+"graph_n24_p50,0.gml",24,Pure Random (P2),2.0,2.00001,13,4,214879
+"graph_n24_p50,0.gml",24,Rand Greedy (P2),2.0,2.00003,13,4,34867
+"graph_n24_p50,0.gml",24,Sim Annealing (P2),2.0,2.00001,13,4,579518
+"graph_n24_p75,0.gml",24,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n24_p75,0.gml",24,Greedy (P1),1 Iter,0.00024,8,N/A,3
+"graph_n24_p75,0.gml",24,Pure Random (P2),2.0,2.00001,8,3,248261
+"graph_n24_p75,0.gml",24,Rand Greedy (P2),2.0,2.00003,8,3,34947
+"graph_n24_p75,0.gml",24,Sim Annealing (P2),2.0,2.00001,8,3,622521
+"graph_n25_p12,5.gml",25,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n25_p12,5.gml",25,Greedy (P1),1 Iter,0.00024,82,N/A,10
+"graph_n25_p12,5.gml",25,Pure Random (P2),2.0,2.00001,79,9,196606
+"graph_n25_p12,5.gml",25,Rand Greedy (P2),2.0,2.00005,75,8,25953
+"graph_n25_p12,5.gml",25,Sim Annealing (P2),2.0,2.00001,75,8,522785
+"graph_n25_p25,0.gml",25,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n25_p25,0.gml",25,Greedy (P1),1 Iter,0.00057,40,N/A,7
+"graph_n25_p25,0.gml",25,Pure Random (P2),2.0,2.00001,35,6,206084
+"graph_n25_p25,0.gml",25,Rand Greedy (P2),2.0,2.00006,35,6,27850
+"graph_n25_p25,0.gml",25,Sim Annealing (P2),2.0,2.00001,35,6,528677
+"graph_n25_p50,0.gml",25,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n25_p50,0.gml",25,Greedy (P1),1 Iter,0.00018,13,N/A,4
+"graph_n25_p50,0.gml",25,Pure Random (P2),2.0,2.00002,13,4,220879
+"graph_n25_p50,0.gml",25,Rand Greedy (P2),2.0,2.00008,13,4,29790
+"graph_n25_p50,0.gml",25,Sim Annealing (P2),2.0,2.00001,13,4,562500
+"graph_n25_p75,0.gml",25,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n25_p75,0.gml",25,Greedy (P1),1 Iter,0.00034,10,N/A,3
+"graph_n25_p75,0.gml",25,Pure Random (P2),2.0,2.00001,7,2,236440
+"graph_n25_p75,0.gml",25,Rand Greedy (P2),2.0,2.00002,7,2,39894
+"graph_n25_p75,0.gml",25,Sim Annealing (P2),2.0,2.00001,7,2,619798
+"graph_n26_p12,5.gml",26,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n26_p12,5.gml",26,Greedy (P1),1 Iter,0.00026,97,N/A,11
+"graph_n26_p12,5.gml",26,Pure Random (P2),2.0,2.00002,97,9,180247
+"graph_n26_p12,5.gml",26,Rand Greedy (P2),2.0,2.00002,92,10,23582
+"graph_n26_p12,5.gml",26,Sim Annealing (P2),2.0,2.00001,89,9,500095
+"graph_n26_p25,0.gml",26,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n26_p25,0.gml",26,Greedy (P1),1 Iter,0.00021,54,N/A,8
+"graph_n26_p25,0.gml",26,Pure Random (P2),2.0,2.00001,42,5,192288
+"graph_n26_p25,0.gml",26,Rand Greedy (P2),2.0,2.00001,42,5,24892
+"graph_n26_p25,0.gml",26,Sim Annealing (P2),2.0,2.00001,42,5,532147
+"graph_n26_p50,0.gml",26,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n26_p50,0.gml",26,Greedy (P1),1 Iter,0.00017,16,N/A,4
+"graph_n26_p50,0.gml",26,Pure Random (P2),2.0,2.00001,13,3,208408
+"graph_n26_p50,0.gml",26,Rand Greedy (P2),2.0,2.00002,13,3,27972
+"graph_n26_p50,0.gml",26,Sim Annealing (P2),2.0,2.00001,13,3,571726
+"graph_n26_p75,0.gml",26,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n26_p75,0.gml",26,Greedy (P1),1 Iter,0.00023,10,N/A,3
+"graph_n26_p75,0.gml",26,Pure Random (P2),2.0,2.00001,7,2,231552
+"graph_n26_p75,0.gml",26,Rand Greedy (P2),2.0,2.00004,7,2,33769
+"graph_n26_p75,0.gml",26,Sim Annealing (P2),2.0,2.00001,7,2,605967
+"graph_n27_p12,5.gml",27,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n27_p12,5.gml",27,Greedy (P1),1 Iter,0.00023,95,N/A,11
+"graph_n27_p12,5.gml",27,Pure Random (P2),2.0,2.00001,92,8,170695
+"graph_n27_p12,5.gml",27,Rand Greedy (P2),2.0,2.00001,86,8,21671
+"graph_n27_p12,5.gml",27,Sim Annealing (P2),2.0,2.00001,86,8,494661
+"graph_n27_p25,0.gml",27,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n27_p25,0.gml",27,Greedy (P1),1 Iter,0.00059,37,N/A,7
+"graph_n27_p25,0.gml",27,Pure Random (P2),2.0,2.00001,32,6,187111
+"graph_n27_p25,0.gml",27,Rand Greedy (P2),2.0,2.00006,32,6,25438
+"graph_n27_p25,0.gml",27,Sim Annealing (P2),2.0,2.00001,32,6,514654
+"graph_n27_p50,0.gml",27,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n27_p50,0.gml",27,Greedy (P1),1 Iter,0.00014,12,N/A,3
+"graph_n27_p50,0.gml",27,Pure Random (P2),2.0,2.00001,12,3,211136
+"graph_n27_p50,0.gml",27,Rand Greedy (P2),2.0,2.00006,12,3,26317
+"graph_n27_p50,0.gml",27,Sim Annealing (P2),2.0,2.00001,12,3,550472
+"graph_n27_p75,0.gml",27,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n27_p75,0.gml",27,Greedy (P1),1 Iter,0.00030,5,N/A,2
+"graph_n27_p75,0.gml",27,Pure Random (P2),2.0,2.00001,5,2,228891
+"graph_n27_p75,0.gml",27,Rand Greedy (P2),2.0,2.00007,5,2,42305
+"graph_n27_p75,0.gml",27,Sim Annealing (P2),2.0,2.00001,5,2,606837
+"graph_n28_p12,5.gml",28,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n28_p12,5.gml",28,Greedy (P1),1 Iter,0.00022,77,N/A,10
+"graph_n28_p12,5.gml",28,Pure Random (P2),2.0,2.00002,85,11,171005
+"graph_n28_p12,5.gml",28,Rand Greedy (P2),2.0,2.00007,75,9,21716
+"graph_n28_p12,5.gml",28,Sim Annealing (P2),2.0,2.00001,75,9,495579
+"graph_n28_p25,0.gml",28,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n28_p25,0.gml",28,Greedy (P1),1 Iter,0.00024,40,N/A,8
+"graph_n28_p25,0.gml",28,Pure Random (P2),2.0,2.00001,35,5,183274
+"graph_n28_p25,0.gml",28,Rand Greedy (P2),2.0,2.00008,35,5,21532
+"graph_n28_p25,0.gml",28,Sim Annealing (P2),2.0,2.00001,35,5,513294
+"graph_n28_p50,0.gml",28,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n28_p50,0.gml",28,Greedy (P1),1 Iter,0.00032,18,N/A,5
+"graph_n28_p50,0.gml",28,Pure Random (P2),2.0,2.00002,15,4,204544
+"graph_n28_p50,0.gml",28,Rand Greedy (P2),2.0,2.00002,15,4,24393
+"graph_n28_p50,0.gml",28,Sim Annealing (P2),2.0,2.00001,15,4,542911
+"graph_n28_p75,0.gml",28,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n28_p75,0.gml",28,Greedy (P1),1 Iter,0.00015,8,N/A,3
+"graph_n28_p75,0.gml",28,Pure Random (P2),2.0,2.00001,7,2,224236
+"graph_n28_p75,0.gml",28,Rand Greedy (P2),2.0,2.00001,7,2,29108
+"graph_n28_p75,0.gml",28,Sim Annealing (P2),2.0,2.00001,7,2,598422
+"graph_n29_p12,5.gml",29,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n29_p12,5.gml",29,Greedy (P1),1 Iter,0.00030,74,N/A,11
+"graph_n29_p12,5.gml",29,Pure Random (P2),2.0,2.00002,74,11,163401
+"graph_n29_p12,5.gml",29,Rand Greedy (P2),2.0,2.00006,67,9,20821
+"graph_n29_p12,5.gml",29,Sim Annealing (P2),2.0,2.00001,67,9,480200
+"graph_n29_p25,0.gml",29,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n29_p25,0.gml",29,Greedy (P1),1 Iter,0.00026,46,N/A,8
+"graph_n29_p25,0.gml",29,Pure Random (P2),2.0,2.00001,44,7,174588
+"graph_n29_p25,0.gml",29,Rand Greedy (P2),2.0,2.00002,41,6,20286
+"graph_n29_p25,0.gml",29,Sim Annealing (P2),2.0,2.00001,41,6,494549
+"graph_n29_p50,0.gml",29,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n29_p50,0.gml",29,Greedy (P1),1 Iter,0.00020,19,N/A,5
+"graph_n29_p50,0.gml",29,Pure Random (P2),2.0,2.00001,13,3,189161
+"graph_n29_p50,0.gml",29,Rand Greedy (P2),2.0,2.00005,13,3,23767
+"graph_n29_p50,0.gml",29,Sim Annealing (P2),2.0,2.00001,13,3,550968
+"graph_n29_p75,0.gml",29,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n29_p75,0.gml",29,Greedy (P1),1 Iter,0.00034,5,N/A,2
+"graph_n29_p75,0.gml",29,Pure Random (P2),2.0,2.00001,5,2,218049
+"graph_n29_p75,0.gml",29,Rand Greedy (P2),2.0,2.00006,5,2,29392
+"graph_n29_p75,0.gml",29,Sim Annealing (P2),2.0,2.00001,5,2,598526
+"graph_n30_p12,5.gml",30,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n30_p12,5.gml",30,Greedy (P1),1 Iter,0.00068,80,N/A,11
+"graph_n30_p12,5.gml",30,Pure Random (P2),2.0,2.00001,79,10,159120
+"graph_n30_p12,5.gml",30,Rand Greedy (P2),2.0,2.00007,73,9,19149
+"graph_n30_p12,5.gml",30,Sim Annealing (P2),2.0,2.00001,73,9,484966
+"graph_n30_p25,0.gml",30,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n30_p25,0.gml",30,Greedy (P1),1 Iter,0.00023,35,N/A,7
+"graph_n30_p25,0.gml",30,Pure Random (P2),2.0,2.00001,29,5,177253
+"graph_n30_p25,0.gml",30,Rand Greedy (P2),2.0,2.00007,29,5,21517
+"graph_n30_p25,0.gml",30,Sim Annealing (P2),2.0,2.00002,29,5,515298
+"graph_n30_p50,0.gml",30,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n30_p50,0.gml",30,Greedy (P1),1 Iter,0.00015,8,N/A,3
+"graph_n30_p50,0.gml",30,Pure Random (P2),2.0,2.00001,8,3,195638
+"graph_n30_p50,0.gml",30,Rand Greedy (P2),2.0,2.00001,8,3,25117
+"graph_n30_p50,0.gml",30,Sim Annealing (P2),2.0,2.00001,8,3,525997
+"graph_n30_p75,0.gml",30,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+"graph_n30_p75,0.gml",30,Greedy (P1),1 Iter,0.00019,8,N/A,3
+"graph_n30_p75,0.gml",30,Pure Random (P2),2.0,2.00002,8,2,199768
+"graph_n30_p75,0.gml",30,Rand Greedy (P2),2.0,2.00001,8,3,27405
+"graph_n30_p75,0.gml",30,Sim Annealing (P2),2.0,2.00001,8,2,592464
+"graph_n4_p12,5.gml",4,Exhaustive (P1),N/A,0.00004,35,N/A,16
+"graph_n4_p12,5.gml",4,Greedy (P1),1 Iter,0.00002,35,N/A,3
+"graph_n4_p12,5.gml",4,Pure Random (P2),2.0,2.00001,35,3,571189
+"graph_n4_p12,5.gml",4,Rand Greedy (P2),2.0,2.00001,35,3,297528
+"graph_n4_p12,5.gml",4,Sim Annealing (P2),2.0,2.00001,35,3,761587
+"graph_n4_p25,0.gml",4,Exhaustive (P1),N/A,0.00004,30,N/A,16
+"graph_n4_p25,0.gml",4,Greedy (P1),1 Iter,0.00002,35,N/A,3
+"graph_n4_p25,0.gml",4,Pure Random (P2),2.0,2.00001,30,2,575947
+"graph_n4_p25,0.gml",4,Rand Greedy (P2),2.0,2.00001,30,2,297037
+"graph_n4_p25,0.gml",4,Sim Annealing (P2),2.0,2.00001,30,2,748365
+"graph_n4_p50,0.gml",4,Exhaustive (P1),N/A,0.00004,14,N/A,16
+"graph_n4_p50,0.gml",4,Greedy (P1),1 Iter,0.00002,14,N/A,1
+"graph_n4_p50,0.gml",4,Pure Random (P2),2.0,2.00001,14,1,583393
+"graph_n4_p50,0.gml",4,Rand Greedy (P2),2.0,2.00001,14,1,318102
+"graph_n4_p50,0.gml",4,Sim Annealing (P2),2.0,2.00001,14,1,741115
+"graph_n4_p75,0.gml",4,Exhaustive (P1),N/A,0.00004,14,N/A,16
+"graph_n4_p75,0.gml",4,Greedy (P1),1 Iter,0.00001,14,N/A,1
+"graph_n4_p75,0.gml",4,Pure Random (P2),2.0,2.00001,14,1,593470
+"graph_n4_p75,0.gml",4,Rand Greedy (P2),2.0,2.00001,14,1,360695
+"graph_n4_p75,0.gml",4,Sim Annealing (P2),2.0,2.00001,14,1,747853
+"graph_n5_p12,5.gml",5,Exhaustive (P1),N/A,0.00007,53,N/A,32
+"graph_n5_p12,5.gml",5,Greedy (P1),1 Iter,0.00003,53,N/A,4
+"graph_n5_p12,5.gml",5,Pure Random (P2),2.0,2.00001,53,4,511561
+"graph_n5_p12,5.gml",5,Rand Greedy (P2),2.0,2.00001,53,4,223778
+"graph_n5_p12,5.gml",5,Sim Annealing (P2),2.0,2.00001,53,4,718846
+"graph_n5_p25,0.gml",5,Exhaustive (P1),N/A,0.00007,37,N/A,32
+"graph_n5_p25,0.gml",5,Greedy (P1),1 Iter,0.00002,37,N/A,3
+"graph_n5_p25,0.gml",5,Pure Random (P2),2.0,2.00001,37,3,511349
+"graph_n5_p25,0.gml",5,Rand Greedy (P2),2.0,2.00001,37,3,233988
+"graph_n5_p25,0.gml",5,Sim Annealing (P2),2.0,2.00001,37,3,737269
+"graph_n5_p50,0.gml",5,Exhaustive (P1),N/A,0.00007,21,N/A,32
+"graph_n5_p50,0.gml",5,Greedy (P1),1 Iter,0.00002,21,N/A,2
+"graph_n5_p50,0.gml",5,Pure Random (P2),2.0,2.00001,21,2,546117
+"graph_n5_p50,0.gml",5,Rand Greedy (P2),2.0,2.00001,21,2,253706
+"graph_n5_p50,0.gml",5,Sim Annealing (P2),2.0,2.00001,21,2,740888
+"graph_n5_p75,0.gml",5,Exhaustive (P1),N/A,0.00008,12,N/A,32
+"graph_n5_p75,0.gml",5,Greedy (P1),1 Iter,0.00002,19,N/A,2
+"graph_n5_p75,0.gml",5,Pure Random (P2),2.0,2.00001,12,1,561161
+"graph_n5_p75,0.gml",5,Rand Greedy (P2),2.0,2.00001,12,1,328747
+"graph_n5_p75,0.gml",5,Sim Annealing (P2),2.0,2.00001,12,1,721832
+"graph_n6_p12,5.gml",6,Exhaustive (P1),N/A,0.00008,53,N/A,64
+"graph_n6_p12,5.gml",6,Greedy (P1),1 Iter,0.00003,53,N/A,4
+"graph_n6_p12,5.gml",6,Pure Random (P2),2.0,2.00001,53,4,465882
+"graph_n6_p12,5.gml",6,Rand Greedy (P2),2.0,2.00001,53,4,169240
+"graph_n6_p12,5.gml",6,Sim Annealing (P2),2.0,2.00001,53,4,714075
+"graph_n6_p25,0.gml",6,Exhaustive (P1),N/A,0.00010,35,N/A,64
+"graph_n6_p25,0.gml",6,Greedy (P1),1 Iter,0.00003,35,N/A,3
+"graph_n6_p25,0.gml",6,Pure Random (P2),2.0,2.00001,35,3,493935
+"graph_n6_p25,0.gml",6,Rand Greedy (P2),2.0,2.00001,35,3,207653
+"graph_n6_p25,0.gml",6,Sim Annealing (P2),2.0,2.00001,35,3,735953
+"graph_n6_p50,0.gml",6,Exhaustive (P1),N/A,0.00011,23,N/A,64
+"graph_n6_p50,0.gml",6,Greedy (P1),1 Iter,0.00002,23,N/A,2
+"graph_n6_p50,0.gml",6,Pure Random (P2),2.0,2.00001,23,2,490429
+"graph_n6_p50,0.gml",6,Rand Greedy (P2),2.0,2.00001,23,2,239150
+"graph_n6_p50,0.gml",6,Sim Annealing (P2),2.0,2.00001,23,2,745159
+"graph_n6_p75,0.gml",6,Exhaustive (P1),N/A,0.00013,16,N/A,64
+"graph_n6_p75,0.gml",6,Greedy (P1),1 Iter,0.00002,23,N/A,2
+"graph_n6_p75,0.gml",6,Pure Random (P2),2.0,2.00001,16,1,527897
+"graph_n6_p75,0.gml",6,Rand Greedy (P2),2.0,2.00001,16,1,274641
+"graph_n6_p75,0.gml",6,Sim Annealing (P2),2.0,2.00001,16,1,734381
+"graph_n7_p12,5.gml",7,Exhaustive (P1),N/A,0.00019,52,N/A,128
+"graph_n7_p12,5.gml",7,Greedy (P1),1 Iter,0.00004,52,N/A,4
+"graph_n7_p12,5.gml",7,Pure Random (P2),2.0,2.00001,52,4,442771
+"graph_n7_p12,5.gml",7,Rand Greedy (P2),2.0,2.00001,52,4,167305
+"graph_n7_p12,5.gml",7,Sim Annealing (P2),2.0,2.00001,52,4,700986
+"graph_n7_p25,0.gml",7,Exhaustive (P1),N/A,0.00018,37,N/A,128
+"graph_n7_p25,0.gml",7,Greedy (P1),1 Iter,0.00003,37,N/A,3
+"graph_n7_p25,0.gml",7,Pure Random (P2),2.0,2.00001,37,3,459329
+"graph_n7_p25,0.gml",7,Rand Greedy (P2),2.0,2.00002,37,3,181297
+"graph_n7_p25,0.gml",7,Sim Annealing (P2),2.0,2.00001,37,3,719045
+"graph_n7_p50,0.gml",7,Exhaustive (P1),N/A,0.00019,21,N/A,128
+"graph_n7_p50,0.gml",7,Greedy (P1),1 Iter,0.00002,21,N/A,2
+"graph_n7_p50,0.gml",7,Pure Random (P2),2.0,2.00001,21,2,471580
+"graph_n7_p50,0.gml",7,Rand Greedy (P2),2.0,2.00002,21,2,201417
+"graph_n7_p50,0.gml",7,Sim Annealing (P2),2.0,2.00001,21,2,725292
+"graph_n7_p75,0.gml",7,Exhaustive (P1),N/A,0.00021,19,N/A,128
+"graph_n7_p75,0.gml",7,Greedy (P1),1 Iter,0.00003,19,N/A,2
+"graph_n7_p75,0.gml",7,Pure Random (P2),2.0,2.00001,19,2,497713
+"graph_n7_p75,0.gml",7,Rand Greedy (P2),2.0,2.00001,19,2,229397
+"graph_n7_p75,0.gml",7,Sim Annealing (P2),2.0,2.00001,19,2,722189
+"graph_n8_p12,5.gml",8,Exhaustive (P1),N/A,0.00030,60,N/A,256
+"graph_n8_p12,5.gml",8,Greedy (P1),1 Iter,0.00004,60,N/A,4
+"graph_n8_p12,5.gml",8,Pure Random (P2),2.0,2.00001,60,4,410138
+"graph_n8_p12,5.gml",8,Rand Greedy (P2),2.0,2.00001,60,4,151985
+"graph_n8_p12,5.gml",8,Sim Annealing (P2),2.0,2.00001,60,4,688639
+"graph_n8_p25,0.gml",8,Exhaustive (P1),N/A,0.00041,41,N/A,256
+"graph_n8_p25,0.gml",8,Greedy (P1),1 Iter,0.00003,41,N/A,3
+"graph_n8_p25,0.gml",8,Pure Random (P2),2.0,2.00001,41,3,423620
+"graph_n8_p25,0.gml",8,Rand Greedy (P2),2.0,2.00001,41,3,144603
+"graph_n8_p25,0.gml",8,Sim Annealing (P2),2.0,2.00001,41,3,690991
+"graph_n8_p50,0.gml",8,Exhaustive (P1),N/A,0.00040,20,N/A,256
+"graph_n8_p50,0.gml",8,Greedy (P1),1 Iter,0.00003,20,N/A,2
+"graph_n8_p50,0.gml",8,Pure Random (P2),2.0,2.00001,20,2,426566
+"graph_n8_p50,0.gml",8,Rand Greedy (P2),2.0,2.00001,20,2,176628
+"graph_n8_p50,0.gml",8,Sim Annealing (P2),2.0,2.00001,20,2,720179
+"graph_n8_p75,0.gml",8,Exhaustive (P1),N/A,0.00042,20,N/A,256
+"graph_n8_p75,0.gml",8,Greedy (P1),1 Iter,0.00003,20,N/A,2
+"graph_n8_p75,0.gml",8,Pure Random (P2),2.0,2.00001,20,2,461660
+"graph_n8_p75,0.gml",8,Rand Greedy (P2),2.0,2.00001,20,2,207144
+"graph_n8_p75,0.gml",8,Sim Annealing (P2),2.0,2.00001,20,2,698868
+"graph_n9_p12,5.gml",9,Exhaustive (P1),N/A,0.00061,79,N/A,512
+"graph_n9_p12,5.gml",9,Greedy (P1),1 Iter,0.00005,80,N/A,6
+"graph_n9_p12,5.gml",9,Pure Random (P2),2.0,2.00001,79,6,389335
+"graph_n9_p12,5.gml",9,Rand Greedy (P2),2.0,2.00002,79,6,106859
+"graph_n9_p12,5.gml",9,Sim Annealing (P2),2.0,2.00001,79,6,659727
+"graph_n9_p25,0.gml",9,Exhaustive (P1),N/A,0.00066,46,N/A,512
+"graph_n9_p25,0.gml",9,Greedy (P1),1 Iter,0.00004,46,N/A,4
+"graph_n9_p25,0.gml",9,Pure Random (P2),2.0,2.00002,46,4,393453
+"graph_n9_p25,0.gml",9,Rand Greedy (P2),2.0,2.00001,46,4,132088
+"graph_n9_p25,0.gml",9,Sim Annealing (P2),2.0,2.00001,46,4,680603
+"graph_n9_p50,0.gml",9,Exhaustive (P1),N/A,0.00086,25,N/A,512
+"graph_n9_p50,0.gml",9,Greedy (P1),1 Iter,0.00004,32,N/A,3
+"graph_n9_p50,0.gml",9,Pure Random (P2),2.0,2.00001,25,2,421314
+"graph_n9_p50,0.gml",9,Rand Greedy (P2),2.0,2.00002,25,2,150791
+"graph_n9_p50,0.gml",9,Sim Annealing (P2),2.0,2.00001,25,2,717374
+"graph_n9_p75,0.gml",9,Exhaustive (P1),N/A,0.00095,16,N/A,512
+"graph_n9_p75,0.gml",9,Greedy (P1),1 Iter,0.00003,23,N/A,2
+"graph_n9_p75,0.gml",9,Pure Random (P2),2.0,2.00001,16,1,438516
+"graph_n9_p75,0.gml",9,Rand Greedy (P2),2.0,2.00001,16,1,187813
+"graph_n9_p75,0.gml",9,Sim Annealing (P2),2.0,2.00001,16,1,710660
+football,115,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+football,115,Greedy (P1),1 Iter,0.00221,50,N/A,17
+football,115,Pure Random (P2),2.0,2.00002,162,18,54946
+football,115,Rand Greedy (P2),2.0,2.00010,47,15,1870
+football,115,Sim Annealing (P2),2.0,2.00001,78,14,243772
+Facebook_Ego,4039,Exhaustive (P1),N/A,0.00000,N/A,N/A,0
+Facebook_Ego,4039,Greedy (P1),1 Iter,0.48268,126,N/A,28
+Facebook_Ego,4039,Pure Random (P2),2.0,2.00363,23217,2174,263
+Facebook_Ego,4039,Rand Greedy (P2),2.0,2.31495,132,32,7
+Facebook_Ego,4039,Sim Annealing (P2),2.0,2.00028,33770,3221,927
